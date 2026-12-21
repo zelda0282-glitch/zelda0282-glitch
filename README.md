@@ -172,7 +172,17 @@ Python　／　scikit-learn　／　LightGBM　／　Google Colab
 
 ### 개인 실험과 회고
 
-제 노트북에서는 정답이 비어 있는 1행을 제외한 **182,143건**으로 HistGradientBoostingClassifier를 학습했습니다. 각 검증 구간에서 얻은 예측을 합친 ROC-AUC는 **0.737979**였고, 테스트 90,067건의 예측 확률을 CSV로 저장했습니다. 이 수치는 개인 교차검증 결과입니다.
+[개인 분석 노트북 보기 · 코드와 그래프](https://github.com/zelda0282-glitch/zelda0282-glitch/blob/main/projects/fertility-oof.ipynb)　·　[↓ 실행 결과 포함 IPYNB 다운로드](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/fertility-oof.ipynb)
+
+**개인 실험**　HistGradientBoostingClassifier로 임신 성공 여부를 예측했습니다. 검증 데이터가 전처리에 영향을 주지 않도록 각 학습 구간에서만 범주형 변수 20개를 인코딩하고 수치형 변수 47개의 결측치를 중앙값으로 채웠습니다.
+
+**전체 파일 재실행**　학습 256,351건을 세 구간으로 나누고 각 행이 검증용일 때의 예측만 모았습니다. 이렇게 계산한 OOF ROC-AUC는 **0.738584**였습니다. 전체 자료로 다시 학습한 뒤 테스트 90,067건의 예측 확률을 저장하고 ID 순서와 확률 범위를 확인했습니다.
+
+![개인 실험의 ROC 곡선과 세 검증 구간의 ROC-AUC 0.737111, 0.739984, 0.738766](assets/ivf-oof.png)
+
+<sub>왼쪽은 전체 검증 예측의 ROC 곡선입니다. 오른쪽은 구간별 ROC-AUC를 확대한 그래프로, 점선은 전체 검증 점수입니다. 시술 과정 정보가 포함된 개인 교차검증 결과입니다.</sub>
+
+**이전 Colab 기록**　정답이 없는 1행을 제외한 182,143건에서 OOF ROC-AUC는 0.737979였습니다. 이번 파일과 학습 건수가 달라 점수 차이를 모델 개선으로 해석하지 않았습니다.
 
 **다음 실험**　시술 전 입력 조건을 고정하고 같은 검증 구간에서 파생변수만 하나씩 추가해 보고 싶습니다. 이렇게 하면 정보가 추가된 효과와 모델을 바꾼 효과를 구분할 수 있습니다.
 
