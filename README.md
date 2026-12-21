@@ -215,6 +215,8 @@ Python　／　scikit-learn　／　LightGBM　／　Google Colab
 **머신러닝 1조　·　데이터 선정 및 변수사전 작성**  
 2024년 청소년건강행태조사　／　Excel　／　설문 데이터 설계
 
+[↓ 개인 산출물 · 변수사전 다운로드 · XLSX · 시트 5개](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/youth-variables.xlsx)
+
 ### 무엇을 예측하는지 먼저 정의했습니다
 
 조사 문항 M_SAD는 최근 12개월 동안의 우울감 경험을 묻습니다. 설문으로 관찰할 수 있는 범위에 맞춰 경험 있음은 1, 없음은 0으로 정의했습니다. 원자료 열 이름을 분석용 이름에 연결하고, 자료형과 변환 규칙, 확인할 항목을 한 행에서 볼 수 있게 정리했습니다.
@@ -241,6 +243,8 @@ Python　／　scikit-learn　／　LightGBM　／　Google Colab
 
 **2조 코드브루　·　데이터 분석·시각화 미니 프로젝트**  
 개인 분석 노트북　／　Python · pandas · SciPy · Google Colab
+
+[↓ 팀 최종 발표자료 다운로드 · PDF · 51쪽](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/codebrew-final.pdf)
 
 ### 세 지표 중 흡연 여부와 가장 큰 연관성을 보인 것은?
 
