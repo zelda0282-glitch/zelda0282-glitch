@@ -261,6 +261,8 @@ Python　／　scikit-learn　／　LightGBM　／　Google Colab
 
 [↓ 팀 최종 발표자료 다운로드 · PDF · 51쪽](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/codebrew-final.pdf)
 
+[개인 분석 노트북 보기 · 실행 그래프 8개](https://github.com/zelda0282-glitch/zelda0282-glitch/blob/main/projects/smoking-analysis.ipynb)　·　[↓ 실행 결과 포함 IPYNB 다운로드](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/smoking-analysis.ipynb)
+
 ### 세 지표 중 흡연 여부와 가장 큰 연관성을 보인 것은?
 
 팀 과제에서 저는 개인 분석 노트북으로 BMI, 공복 혈당, 중성지방을 비교했습니다. 흡연군은 2,571건, 비흡연군은 4,429건이었습니다. 두 집단의 분산이 같다는 가정을 두지 않기 위해 Welch의 t 검정을 사용했습니다.
@@ -281,11 +283,25 @@ Python　／　scikit-learn　／　LightGBM　／　Google Colab
 
 세 지표의 집단 간 평균 차이는 모두 통계적으로 유의했습니다(p < 0.05). 세 지표 가운데 중성지방의 상관계수가 가장 컸습니다. 단위가 다른 지표를 평균 차이의 크기만으로 순위 매기지 않도록 상관계수를 함께 제시했습니다.
 
+**개인 분석 · 평균 차이가 분포에서도 보일까?**
+
+![흡연 여부에 따른 BMI, 혈압, 중성지방의 분포](assets/smoking-box.png)
+
+혈압은 두 집단의 중앙값과 상자 범위가 거의 겹쳤습니다. 중성지방은 흡연군의 중앙값이 더 높고 가운데 50%의 분포도 더 넓었습니다.
+
 **두 집단의 비만 비율은 얼마나 달랐을까?**
 
 ![두 집단의 비만 비율은 얼마나 달랐을까?](assets/smoking-bmi.png)
 
 <sub>개인 분석 노트북 실행 결과 · 비만으로 분류된 비율은 비흡연군 30.8%, 흡연군 42.5%로 11.7%p 차이가 났습니다.</sub>
+
+**개인 분석 · 세 기준을 동시에 충족한 비율은?**
+
+BMI 25 이상, 공복 혈당 100 이상, 중성지방 150 이상에 각각 1점을 부여했습니다. 세 기준을 모두 충족한 비율은 비흡연군 5.2%(230/4,429), 흡연군 11.6%(297/2,571)였습니다.
+
+![흡연 여부에 따라 실습 기준을 0개부터 3개까지 충족한 비율](assets/smoking-score.png)
+
+<sub>그래프의 ‘대사 위험 점수’는 실습에서 만든 항목 수입니다. 임상적으로 검증된 위험도나 발병 확률을 뜻하지 않습니다.</sub>
 
 **회고**　전체 수치형 변수에서는 키도 0.395의 상관을 보였습니다. 집단 구성이 결과에 영향을 줄 수 있어 이 분석에서는 표본에서 관찰한 연관성까지만 설명했습니다. 이 자료에는 성별 항목이 없어, 다음에는 연령대로 나누어 비교하고 성별 정보가 있는 별도 자료에서도 같은 경향이 유지되는지 확인하고 싶습니다.
 
