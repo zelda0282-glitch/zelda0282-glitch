@@ -366,13 +366,27 @@ DermCare AI에 로그인해 페니라민정을 검색하고 ‘노인주의’�
 **머신러닝 심화 8일차　·　개인 실습　·　2026.08.26**  
 Python　／　Google Colab　／　scikit-learn　／　Optuna　／　SHAP
 
-[실습 기록 보기 · 수정 코드와 모델 비교표](https://github.com/zelda0282-glitch/zelda0282-glitch/blob/main/projects/heart-shap.ipynb)
+[실행 결과와 수정 코드 보기](https://github.com/zelda0282-glitch/zelda0282-glitch/blob/main/projects/heart-shap.ipynb)　·　[↓ 실행 결과 포함 IPYNB 다운로드](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/heart-shap.ipynb)
 
 ### 한 사람의 예측을 설명하려면 어느 값을 써야 할까?
 
 수업에서 제공한 노트북에서 Colab 파일 업로드를 활성화하고 심장병 예측 실습을 진행했습니다. 1,025건을 학습용 820건과 평가용 205건으로 나누고, 앙상블 모델 5종을 기본 설정과 GridSearch, Optuna로 비교했습니다.
 
 **직접 수정한 부분**　SHAP이 반환한 배열의 크기는 (205, 13, 2)였습니다. 한 사례를 골라도 변수 13개마다 두 클래스의 기여도가 남았습니다. Waterfall과 Force 그래프에서 심장병이 있는 클래스의 기여도와 기준값을 함께 선택하도록 코드를 수정하고, 세 사례에서 두 그래프를 확인했습니다.
+
+### 같은 사례를 두 가지 그래프로 읽기
+
+**Waterfall · 변수별 기여도**　두 번째 사례에서 기준값 0.551에 변수 13개의 기여도를 더하면 모델 출력은 0.859가 됩니다. 가장 크게 높인 변수는 ca(+0.094)와 thal(+0.089)이었습니다.
+
+![사례 2의 양성 클래스 SHAP Waterfall 그래프](assets/heart-waterfall.png)
+
+**Force · 기여 방향 비교**　분홍색은 출력을 높이고 파란색은 낮춥니다. sex와 cp는 반대 방향으로 작용했습니다. 그래프의 0.86은 위의 0.859를 반올림한 값입니다.
+
+![사례 2의 양성 클래스 SHAP Force 그래프](assets/heart-force.png)
+
+<sub>개인 실습 당시 저장한 SHAP 값으로 다시 그렸습니다. 개별 입력값은 생략했습니다. 숫자는 모델의 출력이며 임상적으로 검증된 발병 확률을 의미하지 않습니다.</sub>
+
+### 모델 5종의 정확도와 ROC-AUC 비교
 
 ![앙상블 모델 5종의 기본 설정, GridSearch, Optuna별 정확도와 ROC-AUC](assets/heart-comparison.png)
 
