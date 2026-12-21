@@ -38,8 +38,6 @@
 
 ## 🗂 Project Summary　프로젝트 한눈에 보기
 
-**자료 다운로드**　[전체 자료 14개 · ZIP](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/portfolio.zip)
-
 | 프로젝트 | 기간 | 담당 업무와 결과 |
 |:---|:---|:---|
 | [01　필케어](#project-1) | 2026.11 – 12 | 복용법 정제와 LLM 상담 개발　／　서비스 배포 · PR 25건 병합 |
@@ -58,8 +56,6 @@
 
 **배포 완료　·　5인 팀　·　LLM 상담 및 복약 가이드 담당**  
 [서비스 열기](https://pill-care.duckdns.org/)　 ·　[Swagger API 문서](https://pill-care.duckdns.org/api/docs)　 ·　[팀 저장소](https://github.com/AI-HealthCare-07/Pill-Care)
-
-**자료 다운로드**　[요구사항](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/requirements.pdf) · [와이어프레임](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/wireframes.pdf) · [ERD](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/erd.pdf) · [챗봇 회의자료](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/chatbot.pdf) · [4종 ZIP](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/pill-care.zip)
 
 ### 사용자의 질문과 의약품 원문을 어떻게 연결할까?
 
@@ -141,7 +137,7 @@
 **6조 온새로미　·　5인 팀　·　데이터 및 모델 선정**  
 Python　／　scikit-learn　／　LightGBM　／　Google Colab
 
-**자료 다운로드**　[발표 PPTX](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/fertility.pptx) · [발표 PDF](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/fertility.pdf)
+[↓ 최종 발표자료 다운로드 · PPTX · 38장](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/fertility.pptx)
 
 ### 미니 프로젝트　어떤 기준으로 모델을 고를까?
 
@@ -188,8 +184,7 @@ Python　／　scikit-learn　／　LightGBM　／　Google Colab
 **D조 씨벤져스　·　서비스 기획과 문제 정의**  
 산출물　／　파마세이프 제안 · 메디컬 블랙박스 AI 기획서
 
-**자료 다운로드**　[최종 발표 PPTX](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/medical-box.pptx) · [최종 발표 PDF](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/medical-box.pdf) · [개인 기획서](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/medical-plan.pdf) · [6종 ZIP](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/medical-all.zip)  
-[특성요인도 PPTX](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/medical-causes.pptx) · [특성요인도 PDF](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/medical-causes.pdf) · [데이터 분석 계획 PPTX](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/medical-analysis.pptx)
+[↓ 최종 발표자료 다운로드 · PPTX · 49장](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/medical-box.pptx)
 
 ### 환자가 복용약을 설명하기 어려운 순간
 
@@ -220,8 +215,6 @@ Python　／　scikit-learn　／　LightGBM　／　Google Colab
 **머신러닝 1조　·　데이터 선정 및 변수사전 작성**  
 2024년 청소년건강행태조사　／　Excel　／　설문 데이터 설계
 
-**자료 다운로드**　[변수사전 XLSX](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/youth.xlsx)
-
 ### 무엇을 예측하는지 먼저 정의했습니다
 
 조사 문항 M_SAD는 최근 12개월 동안의 우울감 경험을 묻습니다. 설문으로 관찰할 수 있는 범위에 맞춰 경험 있음은 1, 없음은 0으로 정의했습니다. 원자료 열 이름을 분석용 이름에 연결하고, 자료형과 변환 규칙, 확인할 항목을 한 행에서 볼 수 있게 정리했습니다.
@@ -248,8 +241,6 @@ Python　／　scikit-learn　／　LightGBM　／　Google Colab
 
 **2조 코드브루　·　데이터 분석·시각화 미니 프로젝트**  
 개인 분석 노트북　／　Python · pandas · SciPy · Google Colab
-
-**자료 다운로드**　[발표 PDF](https://github.com/zelda0282-glitch/zelda0282-glitch/releases/download/portfolio-files-v1/smoking.pdf)
 
 ### 세 지표 중 흡연 여부와 가장 큰 연관성을 보인 것은?
 
