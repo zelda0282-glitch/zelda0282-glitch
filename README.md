@@ -16,6 +16,8 @@
 
 ## 🧰 Skills　기술을 적용한 작업
 
+**개인 프로젝트 · 개발 중**　Next.js와 TypeScript로 화면을 만들고, Python과 FastAPI로 서버 API를 개발하고 있습니다.
+
 **Python · pandas · SciPy**　의약품 설명에서 연령과 복용 조건을 분리하고, 건강검진 표본의 집단별 평균 차이와 상관관계를 분석했습니다.
 
 **scikit-learn · LightGBM**　예측 시점에 따라 변수를 나누고 층화 교차검증으로 모델을 비교했습니다. ROC-AUC와 PR-AUC를 함께 읽었습니다.
