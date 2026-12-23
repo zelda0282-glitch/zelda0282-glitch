@@ -136,18 +136,23 @@ KT M&S에서 고객의 문의를 듣고 제휴사 정산 내역을 검토했습�
 
 ![예시정 A의 졸음 주의와 예시정 B의 집중 주의를 나눠 보여 주는 계기판과 쉬운 요약](assets/pillcare-guide.webp)
 
-#### 02　AI 상담 챗봇 · 운전 관련 질문과 답변 근거
+#### 02　AI 상담 챗봇 · 한글로 질문하고 한국어로 답변 받기
+
+**채팅창에 한글로 직접 질문하면 선택한 약의 공식 의약품 정보를 바탕으로 한국어 답변을 받을 수 있습니다.** 일상에서 쓰는 말로 질문하거나 화면에 제시된 예시를 골라 수정할 수 있습니다.
+
+> **사용자**　“이 약 먹고 운전해도 돼요?”<br>
+> **AI 상담 답변 발췌**　“판콜에이내복액은 복용하는 동안 졸음이 오는 경우가 있어, 공식 자료에서 자동차 운전이나 기계류 운전 조작을 피하라고 안내하고 있습니다 [1].”
 
 저는 [상담 API에 복약 가이드 ID를 연결](https://github.com/AI-HealthCare-07/Pill-Care/pull/16)해 사용자가 약 이름을 다시 입력하지 않고 질문할 수 있도록 했습니다. 운전 관련 질문에는 선택한 약의 공식 주의 문구를 AI 설명 위에 강조해, 사용자가 두 내용을 바로 비교할 수 있게 했습니다.
 
-| ① 상담할 약 선택 | ② 운전 관련 질문 입력 |
+| ① 상담할 약 선택 | ② 한글로 직접 질문하기 |
 |:---|:---|
-| [![① 상담할 약 선택](assets/pillcare-ai-select.png)](assets/pillcare-ai-select.png) | [![② 운전 관련 질문 입력](assets/pillcare-ai-prompt.png)](assets/pillcare-ai-prompt.png) |
-| 약을 선택하면 약 이름 옆에 운전 주의 등급이 표시됩니다. 화면에서는 예시 약 중 판콜에이내복액을 선택했습니다. | 운전 관련 예시를 누르면 질문이 입력창에 채워집니다. 사용자는 상황에 맞게 문장을 고친 뒤 보낼 수 있습니다. |
+| [![① 상담할 약 선택](assets/pillcare-ai-select.png)](assets/pillcare-ai-select.png) | [![② 한글로 직접 질문하기](assets/pillcare-ai-prompt.png)](assets/pillcare-ai-prompt.png) |
+| 약을 선택하면 약 이름 옆에 운전 주의 등급이 표시됩니다. 화면에서는 예시 약 중 판콜에이내복액을 선택했습니다. | 채팅창에 “이 감기약 먹고 운전해도 돼요?”처럼 한글로 입력한 뒤 ‘보내기’를 누릅니다. 예시 질문을 눌러 입력창에 채울 수도 있습니다. |
 
-| ③ 공식 원문과 AI 설명 비교 | ④ 후속 질문과 답변 평가 |
+| ③ 한국어 답변과 공식 원문 비교 | ④ 후속 질문과 답변 평가 |
 |:---|:---|
-| [![③ 공식 원문과 AI 설명 비교](assets/pillcare-ai-source.png)](assets/pillcare-ai-source.png) | [![④ 후속 질문과 답변 평가](assets/pillcare-ai-followup.png)](assets/pillcare-ai-followup.png) |
+| [![③ 한국어 답변과 공식 원문 비교](assets/pillcare-ai-source.png)](assets/pillcare-ai-source.png) | [![④ 후속 질문과 답변 평가](assets/pillcare-ai-followup.png)](assets/pillcare-ai-followup.png) |
 | “이 약 먹고 운전해도 돼요?”라는 질문에 ‘운전 삼가’ 표시와 식약처 원문을 먼저 보여줍니다. AI 설명 아래에는 출처와 ‘근거 원문 보기’를 배치했습니다. | 답변 아래에서 졸음이나 어지러움에 관한 후속 질문을 선택할 수 있습니다. ‘도움이 됐어요’와 ‘아쉬워요’ 버튼으로 답변을 평가할 수 있습니다. |
 
 **복약 가이드 연동 · 로컬 시연**
