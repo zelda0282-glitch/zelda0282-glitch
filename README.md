@@ -10,7 +10,7 @@
 <td valign="middle">
 <strong>윤지영　Zelda Yoon</strong><br>
 AI 헬스케어 개발자<br><br>
-<strong>TEL.</strong>　010-3000-9550<br>
+
 <strong>E-MAIL.</strong>　<a href="mailto:zelda0282@gmail.com">zelda0282@gmail.com</a><br>
 <strong>GitHub.</strong>　<a href="https://github.com/zelda0282-glitch">github.com/zelda0282-glitch</a>
 </td>
