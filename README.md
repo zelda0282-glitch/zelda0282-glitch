@@ -23,7 +23,7 @@ KT M&S에서 고객의 문의를 듣고 제휴사 정산 내역을 검토했습�
 
 데이터 분석에서도 같은 질문을 던집니다. 난임 시술 결과를 예측할 때는 각 변수를 언제 알 수 있는지부터 나눴습니다. 시술 전에 쓸 수 있는 모델과 시술이 진행된 뒤에야 쓸 수 있는 모델은 같은 점수표에서도 따로 읽어야 하기 때문입니다.
 
-[노션 포트폴리오](https://dirt-cost-c0c.notion.site/AI-43d76a26ca1e80c3995ae9625b3b0ca1)　 ·　[필케어 서비스](https://pill-care.duckdns.org/)　 ·　[API 문서](https://pill-care.duckdns.org/api/docs)　 ·　[내가 작성한 코드 변경 내역](https://github.com/AI-HealthCare-07/Pill-Care/pulls?q=is%3Apr+author%3Azelda0282-glitch+is%3Amerged)
+[노션 포트폴리오](https://dirt-cost-c0c.notion.site/AI-43d76a26ca1e80c3995ae9625b3b0ca1)　 ·　[영문 포트폴리오 미리보기](https://zy-preview-8247.speckledlyre128.chatgpt.site/?lang=en) (본인 전용)　 ·　[필케어 서비스](https://pill-care.duckdns.org/)　 ·　[API 문서](https://pill-care.duckdns.org/api/docs)　 ·　[내가 작성한 코드 변경 내역](https://github.com/AI-HealthCare-07/Pill-Care/pulls?q=is%3Apr+author%3Azelda0282-glitch+is%3Amerged)
 
 | 분야 | 실제 개발 경험 |
 |:---|:---|
