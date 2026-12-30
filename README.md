@@ -106,7 +106,7 @@ KT M&S에서 고객의 문의를 듣고 제휴사 정산 내역을 검토했습�
 <a href="https://github.com/zelda0282-glitch/zelda0282-glitch/blob/main/projects/pillcare.md"><img src="assets/pillcare-chat.webp" alt="필케어 상세 보기" width="100%"><br><br><strong>01　필케어 ↗</strong></a><br>
 <sub>2026.11 – 12</sub><br><br>
 <strong>LLM 상담 · 복약 가이드 · 진료 질문지</strong><br>
-한글 질문에 식약처 원문과 답변을 함께 보여주는 상담 챗봇을 개발하고 배포했습니다.
+한글 질문에 식약처 원문과 답변을 함께 보여주는 상담 챗봇을 개발하고 배포했습니다. 2026.12.30 기준 개인 PR 35건 중 34건을 병합했으며, [최근 소아 근거 보정 PR #109](https://github.com/AI-HealthCare-07/Pill-Care/pull/109)까지 운영에 반영했습니다.
 </td>
 <td width="50%" valign="top">
 <a id="project-2"></a>
